@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Vysorix</string>
+    <string name="notification_channel_name">Vysorix Screen Mirroring</string>
+    <string name="notification_channel_desc">Active high-performance screen capture channel</string>
+    <string name="notification_title">Vysorix Mirroring Active</string>
+    <string name="notification_text">Ultra-low latency screen capture is running</string>
+    <string name="action_stop">Stop Mirroring</string>
+</resources>

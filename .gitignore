@@ -1,0 +1,30 @@
+# CMake / C++ build artifacts
+build/
+dist/
+CMakeUserPresets.json
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+build_log.txt
+build_err.txt
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/**/build/
+*.apk
+*.aab
+*.ap_
